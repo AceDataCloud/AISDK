@@ -24,3 +24,5 @@ try {
 ```
 
 The default connection exposes five read-only tools. To expose the six billable tools use `mode: 'generate'` and supply an application-controlled `authorize` callback that checks the individual tool and arguments. Keep the original task ID and query it until terminal. [Tool catalog](https://acemusic.mcp.acedata.cloud/.well-known/mcp/server-card.json) · [API guide](https://platform.acedata.cloud/documents/acemusic)
+
+When the hosted MCP enables reference assets, read-only mode can get an owned asset or list its history. Generate mode also exposes the separately paid asset import tool. Pass the resulting asset ID and type together to v1.1 idea generation.
