@@ -6,7 +6,7 @@ Install `@acedatacloud/ai-sdk-wan` from npm after its release alongside your app
 
 ## Connect and run a scoped tool
 
-Open [Ace Data Cloud Applications](https://platform.acedata.cloud/console/applications?utm_source=vercel-ai-sdk&utm_medium=integration&utm_campaign=evergreen), select General application or the service application, and use **Keys / Manage Keys → Create**. Grant the relevant endpoint permissions and keep the raw key in your server environment as `ACEDATACLOUD_API_KEY`.
+Open [Ace Data Cloud Applications](https://platform.acedata.cloud/console/applications?utm_source=vercel_ai_sdk&utm_medium=integration&utm_campaign=evergreen), select General application or the service application, and use **Keys / Manage Keys → Create**. Grant the relevant endpoint permissions and keep the raw key in your server environment as `ACEDATACLOUD_API_KEY`.
 
 Start with an existing task ID. A successful creation may return a pending task ID that you can use in the lookup tool.
 
