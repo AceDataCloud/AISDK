@@ -1,0 +1,52 @@
+{
+  "name": "@acedatacloud/ai-sdk-veo",
+  "version": "0.1.0",
+  "description": "Veo by Ace Data Cloud: Generate Veo videos from text or reference frames, then look up the original task ID.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./types.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "README_zh-CN.md",
+    "types.d.ts"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AceDataCloud/AISDK.git",
+    "directory": "packages/veo"
+  },
+  "homepage": "https://github.com/AceDataCloud/AISDK/tree/main/packages/veo#readme",
+  "bugs": {
+    "url": "https://github.com/AceDataCloud/AISDK/issues"
+  },
+  "keywords": [
+    "veo",
+    "ai-sdk",
+    "vercel",
+    "mcp",
+    "acedatacloud"
+  ],
+  "dependencies": {
+    "@ai-sdk/mcp": "^2.0.73"
+  },
+  "peerDependencies": {
+    "ai": "^7.0.137",
+    "zod": "^3.25.76 || ^4.1.8"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  }
+}
