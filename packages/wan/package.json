@@ -1,0 +1,52 @@
+{
+  "name": "@acedatacloud/ai-sdk-wan",
+  "version": "0.1.0",
+  "description": "Wan by Ace Data Cloud: Generate Wan videos from prompts or references and retrieve the original task by ID.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./types.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "README_zh-CN.md",
+    "types.d.ts"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AceDataCloud/AISDK.git",
+    "directory": "packages/wan"
+  },
+  "homepage": "https://github.com/AceDataCloud/AISDK/tree/main/packages/wan#readme",
+  "bugs": {
+    "url": "https://github.com/AceDataCloud/AISDK/issues"
+  },
+  "keywords": [
+    "wan",
+    "ai-sdk",
+    "vercel",
+    "mcp",
+    "acedatacloud"
+  ],
+  "dependencies": {
+    "@ai-sdk/mcp": "^2.0.73"
+  },
+  "peerDependencies": {
+    "ai": "^7.0.137",
+    "zod": "^3.25.76 || ^4.1.8"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  }
+}
