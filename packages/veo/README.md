@@ -2,7 +2,11 @@
 
 Generate Veo videos from text or reference frames, then look up the original task ID.
 
-Install `@acedatacloud/ai-sdk-veo` from npm after its release alongside your application's pinned `ai` and `zod` dependencies.
+Install the public package in your AI SDK application with Node.js 22 or later.
+
+```sh
+npm install @acedatacloud/ai-sdk-veo@0.1.0 ai zod
+```
 
 ## Connect and run a scoped tool
 

@@ -6,10 +6,10 @@ Service-specific AI SDK tool packages, backed by existing Ace hosted MCP service
 
 | Service | Package | Integration guide |
 | --- | --- | --- |
-| Wan by Ace Data Cloud | `@acedatacloud/ai-sdk-wan` (build from source) | [English](packages/wan/README.md) · [中文](packages/wan/README_zh-CN.md) |
-| Seedream by Ace Data Cloud | `@acedatacloud/ai-sdk-seedream` (build from source) | [English](packages/seedream/README.md) · [中文](packages/seedream/README_zh-CN.md) |
-| Veo by Ace Data Cloud | `@acedatacloud/ai-sdk-veo` (build from source) | [English](packages/veo/README.md) · [中文](packages/veo/README_zh-CN.md) |
-| Google Search (SERP) by Ace Data Cloud | `@acedatacloud/ai-sdk-serp` (build from source) | [English](packages/serp/README.md) · [中文](packages/serp/README_zh-CN.md) |
+| Wan by Ace Data Cloud | [`@acedatacloud/ai-sdk-wan`](https://www.npmjs.com/package/@acedatacloud/ai-sdk-wan/v/0.1.0) | [English](packages/wan/README.md) · [中文](packages/wan/README_zh-CN.md) |
+| Seedream by Ace Data Cloud | [`@acedatacloud/ai-sdk-seedream`](https://www.npmjs.com/package/@acedatacloud/ai-sdk-seedream/v/0.1.0) | [English](packages/seedream/README.md) · [中文](packages/seedream/README_zh-CN.md) |
+| Veo by Ace Data Cloud | [`@acedatacloud/ai-sdk-veo`](https://www.npmjs.com/package/@acedatacloud/ai-sdk-veo/v/0.1.0) | [English](packages/veo/README.md) · [中文](packages/veo/README_zh-CN.md) |
+| Google Search (SERP) by Ace Data Cloud | [`@acedatacloud/ai-sdk-serp`](https://www.npmjs.com/package/@acedatacloud/ai-sdk-serp/v/0.1.0) | [English](packages/serp/README.md) · [中文](packages/serp/README_zh-CN.md) |
 | ACE Music by Ace Data Cloud | [`@acedatacloud/ai-sdk-acemusic`](https://www.npmjs.com/package/@acedatacloud/ai-sdk-acemusic) | [English](packages/acemusic/README.md) · [中文](packages/acemusic/README_zh-CN.md) |
 | Suno by Ace Data Cloud | `@acedatacloud/ai-sdk-suno` | [English](packages/suno/README.md) · [中文](packages/suno/README_zh-CN.md) |
 | Seedance by Ace Data Cloud | `@acedatacloud/ai-sdk-seedance` | [English](packages/seedance/README.md) · [中文](packages/seedance/README_zh-CN.md) |
