@@ -6,12 +6,14 @@ import { join, resolve } from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 
-for(const mode of ['processing','already-accepted','mismatch','selected']){
-  test(`publisher ${mode}: no repeated accepted write and exact integrity`,()=>{
+for(const [mode, slug, version] of [
+  ...['processing', 'already-accepted', 'mismatch'].map(mode => [mode, 'gpt-image', '0.1.0']),
+  ['selected', 'acemusic', '0.2.0'],
+  ...['veo', 'serp', 'seedream', 'wan'].map(slug => ['selected', slug, '0.1.0']),
+]){
+  test(`publisher ${mode} (${slug}): no repeated accepted write and exact integrity`,()=>{
     const dir=mkdtempSync(join(tmpdir(),'ace-publish-state-'));
     for(const sub of ['bin','package','archives'])mkdirSync(join(dir,sub));
-    const slug = mode === 'selected' ? 'acemusic' : 'gpt-image';
-    const version = mode === 'selected' ? '0.2.0' : '0.1.0';
     writeFileSync(join(dir,'package/package.json'),JSON.stringify({name:`@acedatacloud/ai-sdk-${slug}`,version}));
     const tar=join(dir,'archives',`acedatacloud-ai-sdk-${slug}-${version}.tgz`);execFileSync('tar',['-czf',tar,'-C',dir,'package']);
     if (mode === 'selected') writeFileSync(join(dir, 'archives/other.tgz'), 'must not be read');

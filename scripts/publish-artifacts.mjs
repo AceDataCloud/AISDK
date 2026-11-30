@@ -5,7 +5,7 @@ import { resolve } from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
 const dir=process.argv[2]??'packages';
 const accepted=new Set((process.env.NPM_ALREADY_ACCEPTED??'').split(',').map(x=>x.trim()).filter(Boolean));
-const allowed=['suno','seedance','happyhorse','gpt-image','nano-banana','acemusic'];
+const allowed=['suno','seedance','happyhorse','gpt-image','nano-banana','acemusic','veo','serp','seedream','wan'];
 const selected = process.argv[3];
 if (selected && !allowed.includes(selected)) throw new Error('Unknown package to publish');
 if([...accepted].some(x=>!allowed.includes(x)))throw new Error('Unknown previously accepted package');
