@@ -6,6 +6,7 @@ Service-specific AI SDK tool packages, backed by existing Ace hosted MCP service
 
 | Service | Package | Integration guide |
 | --- | --- | --- |
+| Google Search (SERP) by Ace Data Cloud | `@acedatacloud/ai-sdk-serp` (build from source) | [English](packages/serp/README.md) · [中文](packages/serp/README_zh-CN.md) |
 | ACE Music by Ace Data Cloud | `@acedatacloud/ai-sdk-acemusic` (build from source) | [English](packages/acemusic/README.md) · [中文](packages/acemusic/README_zh-CN.md) |
 | Suno by Ace Data Cloud | `@acedatacloud/ai-sdk-suno` | [English](packages/suno/README.md) · [中文](packages/suno/README_zh-CN.md) |
 | Seedance by Ace Data Cloud | `@acedatacloud/ai-sdk-seedance` | [English](packages/seedance/README.md) · [中文](packages/seedance/README_zh-CN.md) |
