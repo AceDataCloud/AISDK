@@ -1,6 +1,10 @@
 # Seedream by Ace Data Cloud
 
-此包提供独立的 Seedream AI SDK 工具。包发布后安装 `@acedatacloud/ai-sdk-seedream`，并搭配应用所需的 `ai` 和 `zod`。
+此包提供独立的 Seedream AI SDK 工具。使用 Node.js 22 或更高版本，在 AI SDK 应用中安装已发布的 npm 包。
+
+```sh
+npm install @acedatacloud/ai-sdk-seedream@0.1.0 ai zod
+```
 
 在 [Ace Data Cloud 控制台](https://platform.acedata.cloud/console/applications?utm_source=vercel_ai_sdk&utm_medium=integration&utm_campaign=evergreen) 的应用密钥管理中创建密钥，确认所需接口权限和可用余额。将原始应用密钥写入服务端环境变量 `ACEDATACLOUD_API_KEY`，无需添加 Bearer。
 
