@@ -1,0 +1,52 @@
+{
+  "name": "@acedatacloud/ai-sdk-seedream",
+  "version": "0.1.0",
+  "description": "Seedream by Ace Data Cloud: Generate or edit Seedream images and retrieve the original task output.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./types.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "README_zh-CN.md",
+    "types.d.ts"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AceDataCloud/AISDK.git",
+    "directory": "packages/seedream"
+  },
+  "homepage": "https://github.com/AceDataCloud/AISDK/tree/main/packages/seedream#readme",
+  "bugs": {
+    "url": "https://github.com/AceDataCloud/AISDK/issues"
+  },
+  "keywords": [
+    "seedream",
+    "ai-sdk",
+    "vercel",
+    "mcp",
+    "acedatacloud"
+  ],
+  "dependencies": {
+    "@ai-sdk/mcp": "^2.0.73"
+  },
+  "peerDependencies": {
+    "ai": "^7.0.137",
+    "zod": "^3.25.76 || ^4.1.8"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  }
+}
