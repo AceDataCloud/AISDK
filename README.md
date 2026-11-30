@@ -6,6 +6,7 @@ Service-specific AI SDK tool packages, backed by existing Ace hosted MCP service
 
 | Service | Package | Integration guide |
 | --- | --- | --- |
+| Wan by Ace Data Cloud | `@acedatacloud/ai-sdk-wan` (build from source) | [English](packages/wan/README.md) · [中文](packages/wan/README_zh-CN.md) |
 | Seedream by Ace Data Cloud | `@acedatacloud/ai-sdk-seedream` (build from source) | [English](packages/seedream/README.md) · [中文](packages/seedream/README_zh-CN.md) |
 | Veo by Ace Data Cloud | `@acedatacloud/ai-sdk-veo` (build from source) | [English](packages/veo/README.md) · [中文](packages/veo/README_zh-CN.md) |
 | Google Search (SERP) by Ace Data Cloud | `@acedatacloud/ai-sdk-serp` (build from source) | [English](packages/serp/README.md) · [中文](packages/serp/README_zh-CN.md) |
