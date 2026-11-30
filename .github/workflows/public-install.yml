@@ -1,6 +1,11 @@
 name: Public npm installation
 on:
   workflow_dispatch:
+    inputs:
+      services:
+        description: Comma-separated public service slugs. Omit for the original five.
+        type: string
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -14,6 +19,8 @@ jobs:
           node-version: 22
           registry-url: https://registry.npmjs.org
       - run: node scripts/verify-public-install.mjs
+        env:
+          SELECTED_SERVICES: ${{ inputs.services }}
       - uses: actions/upload-artifact@v4
         with:
           name: public-npm-installation
