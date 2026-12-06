@@ -6,11 +6,12 @@ import { join, resolve } from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 
-for(const [mode, slug, version] of [
-  ...['processing', 'already-accepted', 'mismatch'].map(mode => [mode, 'gpt-image', '0.1.0']),
-  ['selected', 'acemusic', '0.2.0'],
-  ...['veo', 'serp', 'seedream', 'wan'].map(slug => ['selected', slug, '0.1.0']),
+for(const [mode, slug] of [
+  ...['processing', 'already-accepted', 'mismatch'].map(mode => [mode, 'gpt-image']),
+  ['selected', 'acemusic'],
+  ...['veo', 'serp', 'seedream', 'wan'].map(slug => ['selected', slug]),
 ]){
+  const { version } = JSON.parse(readFileSync(new URL(`../packages/${slug}/package.json`, import.meta.url)));
   test(`publisher ${mode} (${slug}): no repeated accepted write and exact integrity`,()=>{
     const dir=mkdtempSync(join(tmpdir(),'ace-publish-state-'));
     for(const sub of ['bin','package','archives'])mkdirSync(join(dir,sub));
