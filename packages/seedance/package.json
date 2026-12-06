@@ -1,6 +1,6 @@
 {
   "name": "@acedatacloud/ai-sdk-seedance",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Seedance by Ace Data Cloud: AI SDK tools for generation and persistent task lookup via hosted MCP.",
   "type": "module",
   "main": "./dist/index.js",

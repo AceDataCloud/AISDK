@@ -1,6 +1,6 @@
 {
   "name": "@acedatacloud/ai-sdk-happyhorse",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "HappyHorse by Ace Data Cloud: AI SDK tools for generation and persistent task lookup via hosted MCP.",
   "type": "module",
   "main": "./dist/index.js",
