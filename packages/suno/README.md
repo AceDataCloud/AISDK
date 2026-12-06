@@ -29,9 +29,7 @@ Node.js 22+ is required. Keep dependencies within one AI SDK major. The release 
 
 ![Ace Applications API key location](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
 
-![Create a separate key with scope and usage limit](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-These are existing Ace console screenshots from SunoDify commit `8d3d035` (reused 2026-10-18), not AI SDK configuration screens. Real credentials are not shown.
+This is an existing Ace console screenshot from SunoDify commit `8d3d035` (reused 2026-10-18), not AI SDK configuration screens. Real credentials are not shown.
 
 ## Configure the server and inspect tools — no generation
 
