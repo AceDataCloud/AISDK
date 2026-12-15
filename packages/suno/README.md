@@ -2,6 +2,8 @@
 
 Use Suno in Vercel AI SDK applications through Ace Data Cloud's hosted MCP service. This integration is maintained by Ace Data Cloud, not by the Suno model creator or Vercel. Each service is an independently installable npm package; no local Python server is required.
 
+Pass `chirp-v6.1` or `chirp-v6.1-wild` as `model` to `suno_generate_music`. Use `suno_list_models` to inspect the available models.
+
 ## Install and discovery status
 
 Target official listing: [AI SDK Tools Registry](https://ai-sdk.dev/resources/tools). **Not listed yet.** Version **0.1.0 is published on npm**, with provenance and exact registry integrity readback verified on 2026-10-19. The independent GitHub release archive is also available. Official AI SDK Tools Registry acceptance is a separate stage; this service is not listed there yet.
